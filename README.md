@@ -1,1 +1,1 @@
-# subsea-equipment-intelligence-preview
+Independent research prototype for physics-informed hydraulic condition monitoring in offshore installation equipment. Synthetic-only, not field validated, not a safety system. Core implementation is not publicly distributed. Seeking authorized offline pilot collaboration. No affiliation or endorsement implied.
